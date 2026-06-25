@@ -214,6 +214,7 @@ Root: `/Users/hades/Documents/ukubona-clinical-03`
 
 ## Counts by Extension
 
+
 | Ext | Count | Size |
 |-----|------:|-----:|
 | .json | 63 | 93.6KB |
@@ -233,7 +234,7 @@ Root: `/Users/hades/Documents/ukubona-clinical-03`
 | .log | 1 | 7.3KB |
 | .txt | 1 | 187B |
 | .example | 1 | 95B |
-```
+ 
 
 ---
 
