@@ -1,3 +1,21 @@
+<!-- Paste in <head> -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$','$'],['\\(','\\)']],
+      displayMath: [['$$','$$'],['\\[','\\]']],
+      processEscapes: true
+    },
+    options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+  };
+</script>
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+<!-- Usage inline: $E = mc^2$ -->
+<!-- Usage block:  $$\int_0^\infty e^{-x} dx = 1$$ -->
+
 # xAI
 - [Nonself](https://ukubona-clinical-03.onrender.com/): Environment
   - Senses: Journaling 
@@ -24,7 +42,7 @@
    - Lactic acid
    - Basal Ganglia
    - Corticospinal / Hippocampus / Tectospinal
-- Output (Eigenmodes: Ye shall be known by your fruits): \int E_ijk dt + \epsilon E_ijk t + C_ijk
+- Output (Eigenmodes: Ye shall be known by your fruits): $\int E_ijk \, dt + \epsilon E_ijk \, t + C_ijk$
    - Immune
    - Endocrine
       - Hypothalamus
