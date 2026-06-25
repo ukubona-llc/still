@@ -80,7 +80,7 @@ Root: `/Users/hades/Documents/ukubona-clinical-03`
 │   │   └── __init__.py  (0B)
 │   ├── data/
 │   │   ├── history/
-│   │   │   ├── juliet-kabugo/
+│   │   │   ├── j-k/
 │   │   │   │   ├── 2026-05-11T12-44-31.json  (202B)
 │   │   │   │   ├── 2026-05-11T13-02-41.json  (145B)
 │   │   │   │   ├── 2026-05-11T14-45-43.json  (190B)
@@ -144,10 +144,10 @@ Root: `/Users/hades/Documents/ukubona-clinical-03`
 │   │   │   └── .gitkeep  (0B)
 │   │   ├── patients/
 │   │   │   ├── .gitkeep  (0B)
-│   │   │   ├── juliet-kabugo.json  (330B)
-│   │   │   └── juliet-kabugo.ndjson  (22.0KB)
+│   │   │   ├── j-k.json  (330B)
+│   │   │   └── j-k.ndjson  (22.0KB)
 │   │   ├── uploads/
-│   │   │   └── juliet-kabugo/
+│   │   │   └── j-k/
 │   │   │       ├── 2026-05-14T06-53-03_35ea2264.jpeg  (199.8KB)
 │   │   │       ├── 2026-05-14T08-36-28_36fb30a6.jpg  (67.7KB)
 │   │   │       ├── 2026-05-14T08-36-59_36fb30a6.jpg  (67.7KB)
@@ -256,7 +256,7 @@ Here’s a practical onboarding protocol:
 
 1. **Create the patient record**
    - Go to Patients tab → "new-patient-slug"
-   - Use something clean like `dad-firstname-lastname` or `kabugo-peter-87` (lowercase + hyphens only).
+   - Use something clean like `dad-firstname-lastname` or `k-peter-87` (lowercase + hyphens only).
    - The backend will create the NDJSON stream automatically on first save.
 
 2. **Initial data entry (do this once)**
